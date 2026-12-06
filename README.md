@@ -1,14 +1,9 @@
-<h1 align="center">Hi, I'm Nuril 👋</h1>
+<h1 align="center">Hi, I'm Nuril</h1>
 
 <p align="center">
-  <b>Full-Stack Software Engineer</b> from Semarang, Indonesia 🇮🇩<br/>
-  I build and ship web and mobile products end to end, from database design to production.
-</p>
-
-<p align="center">
-  <a href="https://nuril-studio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nuril.studio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/muhammad-nuril-huda-maulani9b2102342"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.threads.net/@nerf.cinnn"><img src="https://img.shields.io/badge/Threads-@nerf.cinnn-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"/></a>
+  <b>Full-Stack Software Engineer</b> from Semarang, Indonesia<br/>
+  I build and ship web and mobile products end to end, from database design to production.<br/>
+  <a href="https://nuril-studio.vercel.app">nuril-studio.vercel.app</a>
 </p>
 
 ```bash
@@ -18,23 +13,21 @@ $ whoami
 > open source contributor, Ubuntu daily driver
 ```
 
-## 🚀 What I'm doing now
+## What I'm doing now
 
-- 🏢 **Software Engineer at [Kolaris.co](https://kolaris.co)**: I own an HR attendance app for iOS and Android (React Native) and its project management web platform (Laravel), including payroll, payslip, and leave logic.
-- 🤖 **Founder of [KonsultanAI](https://konsultan-ai.com)**: an AI consultancy SaaS with subscription billing through Midtrans.
-- 🎨 **Founder of [Hoodtech](https://hoodtech.my.id)**: a small agency for websites, UI, and brand identity.
-- 🐛 **Open source**: I report the bugs I hit as a user, then send the fix.
+- **Software Engineer at [Kolaris.co](https://kolaris.co)** ([@kolaris-labs](https://github.com/kolaris-labs)): I work on the HR attendance app for iOS and Android (React Native) and its project management web platform (Laravel), including payroll, payslip, and leave logic.
+- **Founder of [KonsultanAI](https://konsultan-ai.com)**: a legal-tech platform with AI case triage and subscription billing through Midtrans.
+- **Founder of [Hoodtech](https://hoodtech.my.id)**: a small agency for websites, UI, and brand identity.
+- **Open source**: I report the bugs I hit as a user, then send the fix.
 
-## 🌍 Open source contributions
+## Open source contributions
 
 | Project | What I did | Status |
 |---|---|---|
-| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Fixed the `yt-dlp-ejs` pin that broke installs ([#60](https://github.com/miqdadbadjuber/luna/pull/60)) | ✅ Merged |
-| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Capped PyAV so local Whisper stops crashing on PyAV 19 ([#61](https://github.com/miqdadbadjuber/luna/pull/61)) | ✅ Merged |
-| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Windowed local Whisper: RAM for a 4-hour video drops from about 11 GB to about 1 GB, plus GPU detection through CTranslate2 ([#62](https://github.com/miqdadbadjuber/luna/pull/62)) | 🔄 In review |
-| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Contrast MCP server, pixel gate, and installer fixes ([#79](https://github.com/miqdadbadjuber/anti-slop/pull/79), [#80](https://github.com/miqdadbadjuber/anti-slop/pull/80), [#81](https://github.com/miqdadbadjuber/anti-slop/pull/81)) | 🔄 In review |
+| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Fixed the `yt-dlp-ejs` pin that broke fresh installs ([#60](https://github.com/miqdadbadjuber/luna/pull/60)) | Merged |
+| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Capped PyAV so local Whisper stops crashing on PyAV 19 ([#61](https://github.com/miqdadbadjuber/luna/pull/61)) | Merged |
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Languages**
 
@@ -67,20 +60,20 @@ $ whoami
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Dokploy](https://img.shields.io/badge/Dokploy-111111?style=flat-square&logo=docker&logoColor=white)
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
-![Linux](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 
-## 📦 Featured projects
+## Featured projects
 
 | Project | About | Stack |
 |---|---|---|
-| [KonsultanAI](https://github.com/KangBasrengg/KonsultanAI) · [live](https://konsultan-ai.com) | AI-assisted legal analysis based on Indonesia's new criminal code (KUHP). Users describe their case and get the relevant legal basis. | TypeScript, Supabase, Midtrans |
-| [Hoodtech](https://github.com/KangBasrengg/hoodtech) · [live](https://hoodtech.my.id) | Website of my software and design agency. | TypeScript |
-| [FinTrack](https://github.com/KangBasrengg/FinTrack) · [live](https://fintrack-tau-mocha.vercel.app/) | Personal finance tracker for income and spending. | TypeScript |
-| [CodeMRI](https://github.com/KangBasrengg/MRI-Code) · [live](https://codemri.vercel.app) | Shows how a piece of software actually runs. | Go |
-| [SIGMA AIR](https://github.com/KangBasrengg/SIGMA-AIR) · [live](https://sigmaair.vercel.app) | Flood and water monitoring information system. | TypeScript |
+| [KonsultanAI](https://github.com/KangBasrengg/KonsultanAI) · [live](https://konsultan-ai.com) | Legal-tech platform for Indonesia: AI triage of a user's case, legal document templates, and a marketplace of verified advocates. | TypeScript, Supabase, PostgreSQL, Midtrans |
+| [nuril-platform-engineering](https://github.com/KangBasrengg/nuril-platform-engineering) | Product engineering case study: assessing, hardening, and releasing a two-service AI interview platform. | Ruby on Rails, React, TypeScript, PostgreSQL, Redis |
+| [CodeMRI](https://github.com/KangBasrengg/MRI-Code) · [live](https://codemri.vercel.app) | Offline CLI that scans a repository into a graph and opens a dashboard showing how the code actually runs. | Go, SQLite, TypeScript |
+| [luna (fork)](https://github.com/KangBasrengg/luna) | My fork of Luna, a local-first video downloader and AI clipper. The branches behind my upstream pull requests live here. | Python, FastAPI, FFmpeg |
 
-## 📫 Get in touch
+## Get in touch
 
-Open to remote work and collaboration. The fastest way to reach me is [LinkedIn](https://linkedin.com/in/muhammad-nuril-huda-maulani9b2102342) or [Threads](https://www.threads.net/@nerf.cinnn).
-
-<p align="center"><i>"PR > complaints."</i></p>
+<p>
+  <a href="https://linkedin.com/in/muhammad-nuril-huda-maulani9b2102342"><img src="https://img.shields.io/badge/-%20-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" height="36"/></a>
+  <a href="https://www.threads.net/@nerf.cinnn"><img src="https://img.shields.io/badge/-%20-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" height="36"/></a>
+</p>

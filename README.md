@@ -16,7 +16,7 @@ $ whoami
 ## What I'm doing now
 
 - **Software Engineer at [Kolaris.co](https://kolaris.co)** ([@kolaris-labs](https://github.com/kolaris-labs)): I work on the HR attendance app for iOS and Android (React Native) and its project management web platform (Laravel), including payroll, payslip, and leave logic.
-- **Founder of [KonsultanAI](https://konsultan-ai.com)**: a legal-tech platform with AI case triage and subscription billing through Midtrans.
+- **Founder of [KonsultanAI](https://konsultan-ai.com)**: a legal admin service for company formation, business licensing, and export-import permits in Indonesia, with an AI legal assistant and a directory of verified advocates.
 - **Founder of [Hoodtech](https://hoodtech.my.id)**: a small agency for websites, UI, and brand identity.
 - **Open source**: I report the bugs I hit as a user, then send the fix.
 
@@ -66,7 +66,7 @@ $ whoami
 
 | Project | About | Stack |
 |---|---|---|
-| [KonsultanAI](https://github.com/KangBasrengg/KonsultanAI) · [live](https://konsultan-ai.com) | Legal-tech platform for Indonesia: AI triage of a user's case, legal document templates, and a marketplace of verified advocates. | TypeScript, Supabase, PostgreSQL, Midtrans |
+| [KonsultanAI](https://github.com/KangBasrengg/KonsultanAI) · [live](https://konsultan-ai.com) | Legal admin service for Indonesia (PT and CV formation, OSS licensing, export-import permits) with an AI legal assistant, contract review, and a directory of verified advocates. | Next.js, TypeScript, Supabase, Gemini, Midtrans |
 | [nuril-platform-engineering](https://github.com/KangBasrengg/nuril-platform-engineering) | Product engineering case study: assessing, hardening, and releasing a two-service AI interview platform. | Ruby on Rails, React, TypeScript, PostgreSQL, Redis |
 | [CodeMRI](https://github.com/KangBasrengg/MRI-Code) · [live](https://codemri.vercel.app) | Offline CLI that scans a repository into a graph and opens a dashboard showing how the code actually runs. | Go, SQLite, TypeScript |
 | [Hoodtech](https://github.com/KangBasrengg/hoodtech) · [live](https://hoodtech.my.id) | Website of Hoodtech, my agency for websites, UI, and brand identity. | Next.js, TypeScript |
@@ -74,7 +74,8 @@ $ whoami
 
 ## Get in touch
 
-<p>
+<p align="center">
   <a href="https://linkedin.com/in/muhammad-nuril-huda-maulani9b2102342"><img src="https://img.shields.io/badge/-%20-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" height="36"/></a>
   <a href="https://www.threads.net/@nerf.cinnn"><img src="https://img.shields.io/badge/-%20-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" height="36"/></a>
+  <a href="https://nuril-studio.vercel.app"><img src="https://img.shields.io/badge/-%20-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTEyIDJhMTQuNSAxNC41IDAgMCAwIDAgMjAgMTQuNSAxNC41IDAgMCAwIDAtMjAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjwvc3ZnPg%3D%3D" alt="nuril.studio" height="36"/></a>
 </p>

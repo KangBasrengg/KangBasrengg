@@ -24,8 +24,15 @@ $ whoami
 
 | Project | What I did | Status |
 |---|---|---|
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Kept the contrast MCP server running after an invalid request ([#79](https://github.com/miqdadbadjuber/anti-slop/pull/79)) | Merged |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Made the pixel diff fail when masks leave nothing to compare ([#80](https://github.com/miqdadbadjuber/anti-slop/pull/80)) | Merged |
+| [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) | Kept the installed skill intact when an update fails partway ([#81](https://github.com/miqdadbadjuber/anti-slop/pull/81)) | Merged |
 | [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Fixed the `yt-dlp-ejs` pin that broke fresh installs ([#60](https://github.com/miqdadbadjuber/luna/pull/60)) | Merged |
 | [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Capped PyAV so local Whisper stops crashing on PyAV 19 ([#61](https://github.com/miqdadbadjuber/luna/pull/61)) | Merged |
+| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Cut local Whisper memory on a nearly 4-hour video from about 11 GB to under 1 GB ([#62](https://github.com/miqdadbadjuber/luna/pull/62)) | Merged |
+| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Added an optional network proxy ([#70](https://github.com/miqdadbadjuber/luna/pull/70)) | Merged |
+| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Added Kick downloads and Kick VOD clipping ([#71](https://github.com/miqdadbadjuber/luna/pull/71)) | Merged |
+| [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) | Used chat replay and donations to pick clips from finished livestreams ([#80](https://github.com/miqdadbadjuber/luna/pull/80)) | Merged |
 
 ## Tech stack
 

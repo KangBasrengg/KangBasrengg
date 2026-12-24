@@ -77,6 +77,7 @@ $ whoami
 | [nuril-platform-engineering](https://github.com/KangBasrengg/nuril-platform-engineering) | Product engineering case study: assessing, hardening, and releasing a two-service AI interview platform. | Ruby on Rails, React, TypeScript, PostgreSQL, Redis |
 | [CodeMRI](https://github.com/KangBasrengg/MRI-Code) · [live](https://codemri.vercel.app) | Offline CLI that scans a repository into a graph and opens a dashboard showing how the code actually runs. | Go, SQLite, TypeScript |
 | [Hoodtech](https://github.com/KangBasrengg/hoodtech) · [live](https://hoodtech.my.id) | Website of Hoodtech, my agency for websites, UI, and brand identity. | Next.js, TypeScript |
+| [anti-slop](https://github.com/miqdadbadjuber/anti-slop) · [live](https://antislop.ai.id) | Rules that keep AI coding agents from producing generic UI, copy, and code. I'm a contributor, with three merged fixes to its MCP server, pixel diff, and CLI. | Python, Node.js, MCP |
 | [luna (fork)](https://github.com/KangBasrengg/luna) | My fork of Luna, a local-first video downloader and AI clipper. The branches behind my upstream pull requests live here. | Python, FastAPI, FFmpeg |
 
 ## Get in touch
